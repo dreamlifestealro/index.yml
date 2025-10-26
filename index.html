@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamLifeStealRO - Minecraft Server</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1a0000, #000);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #ff2e2e;
+      text-shadow: 0 0 15px #ff2e2e;
+    }
+
+    p.ip {
+      margin-top: 10px;
+      font-size: 1.2rem;
+    }
+
+    button.copy-btn {
+      margin-top: 10px;
+      background: #ff2e2e;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    button.copy-btn:hover {
+      background: #ff5555;
+      box-shadow: 0 0 10px #ff2e2e;
+    }
+
+    section {
+      width: 90%;
+      max-width: 900px;
+      margin: 40px auto;
+      background: rgba(20, 0, 0, 0.8);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #ff2e2e40;
+    }
+
+    h2 {
+      color: #ff4040;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      text-shadow: 0 0 8px #ff2e2e;
+    }
+
+    .rank-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .rank-card {
+      background: #111;
+      border: 1px solid #ff2e2e;
+      border-radius: 10px;
+      padding: 15px;
+      transition: 0.3s;
+    }
+
+    .rank-card:hover {
+      background: #1c0000;
+      transform: scale(1.05);
+    }
+
+    .rank-card h3 {
+      color: #ff5555;
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+    }
+
+    .rank-card p {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .rank-card button {
+      background: #ff2e2e;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .rank-card button:hover {
+      background: #ff5555;
+    }
+
+    .founders {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      margin: 30px 0;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+
+    a.discord {
+      color: #7289da;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    a.discord:hover {
+      text-shadow: 0 0 10px #7289da;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DreamLifeStealRO</h1>
+    <p class="ip">IP Server: <b id="server-ip">dreamlifestealro.progamer.me</b></p>
+    <button class="copy-btn" onclick="copyIP()">📋 Copiază IP</button>
+  </header>
+
+  <section id="rankuri">
+    <h2>Rankuri & Prețuri</h2>
+    <div class="rank-grid">
+      <div class="rank-card">
+        <h3>VIP</h3>
+        <p>5 lei</p>
+        <button>Cumpără acum</button>
+      </div>
+      <div class="rank-card">
+        <h3>Visator</h3>
+        <p>15 lei</p>
+        <button>Cumpără acum</button>
+      </div>
+      <div class="rank-card">
+        <h3>Visator+</h3>
+        <p>25 lei</p>
+        <button>Cumpără acum</button>
+      </div>
+      <div class="rank-card">
+        <h3>Donator</h3>
+        <p>40 lei</p>
+        <button>Cumpără acum</button>
+      </div>
+      <div class="rank-card">
+        <h3>Helper</h3>
+        <p>70 lei</p>
+        <button>Cumpără acum</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cereri">
+    <h2>Cereri & Apeluri</h2>
+    <p>Pentru <b>unban</b>, <b>unmute</b> sau <b>cereri de staff</b>, accesează serverul nostru de Discord:</p>
+    <p><a href="https://discord.gg/nzDt7NqyEj" target="_blank" class="discord">➡ Intră pe Discord</a></p>
+  </section>
+
+  <section id="fondatori">
+    <h2>Fondatori</h2>
+    <div class="founders">
+      <p>👑 IonutFra</p>
+      <p>👑 David1445</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 DreamLifeStealRO | Design by IonutFra & David1445
+  </footer>
+
+  <script>
+    function copyIP() {
+      const ip = document.getElementById('server-ip').textContent;
+      navigator.clipboard.writeText(ip);
+      alert("✅ IP copiat: " + ip);
+    }
+  </script>
+</body>
+</html>
